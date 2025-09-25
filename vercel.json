@@ -1,0 +1,13 @@
+{
+  "functions": {
+    "src/app/**": {
+      "maxDuration": 30
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/notes/:slug",
+      "destination": "/notes/:slug"
+    }
+  ]
+}
